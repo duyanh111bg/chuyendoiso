@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Job Suggestion</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>AI Gợi Ý Việc Làm Cho Sinh Viên</h1>
+  </header>
+  <main>
+    <section id="upload-section">
+      <h2>Upload CV</h2>
+      <form id="upload-form">
+        <input type="file" id="cv-file" accept="image/*,.pdf,.docx" required>
+        <button type="submit">Phân Tích</button>
+      </form>
+      <div id="preview"></div>
+    </section>
+    <section id="results-section" style="display:none;">
+      <h2>Kết Quả</h2>
+      <div id="jobs"></div>
+      <div id="gaps"></div>
+      <div id="roadmap"></div>
+      <div id="salary"></div>
+      <div id="trends"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
